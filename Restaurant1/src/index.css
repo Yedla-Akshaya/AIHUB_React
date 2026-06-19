@@ -1,0 +1,10 @@
+.Container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+body {
+  background: linear-gradient(to top, orange, yellow);
+}
+

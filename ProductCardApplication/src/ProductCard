@@ -1,0 +1,85 @@
+import React, { useState } from "react";
+
+function App() {
+  // Object state for form data
+  const [formData, setFormData] = useState({
+    studentName: "",
+    courseName: ""
+  });
+
+  // Store enrolled students
+  const [students, setStudents] = useState([]);
+
+  // Handle input changes
+  const handleChange = (e) => {
+    setFormData({
+      ...formData,
+      [e.target.name]: e.target.value
+    });
+  };
+
+  // Enroll student
+  const enrollStudent = () => {
+    // Validation
+    if (
+      formData.studentName === "" ||
+      formData.courseName === ""
+    ) {
+      alert("Please enter student name and course name");
+      return;
+    }
+
+    // Add student details
+    setStudents([...students, formData]);
+
+    // Clear inputs
+    setFormData({
+      studentName: "",
+      courseName: ""
+    });
+  };
+
+  return (
+    <div>
+      <h1>Course Enrollment Application</h1>
+
+      <input
+        type="text"
+        name="studentName"
+        placeholder="Enter Student Name"
+        value={formData.studentName}
+        onChange={handleChange}
+      />
+
+      <br /><br />
+
+      <input
+        type="text"
+        name="courseName"
+        placeholder="Enter Course Name"
+        value={formData.courseName}
+        onChange={handleChange}
+      />
+
+      <br /><br />
+
+      <button onClick={enrollStudent}>
+        Enroll Now
+      </button>
+
+      <h2>Total Enrollments: {students.length}</h2>
+
+      <h3>Enrolled Students</h3>
+
+      <ul>
+        {students.map((student, index) => (
+          <li key={index}>
+            {student.studentName} enrolled in {student.courseName}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+export default App;

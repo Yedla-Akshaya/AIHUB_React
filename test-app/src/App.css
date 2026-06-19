@@ -1,0 +1,48 @@
+h1{
+  color:rgb(6, 6, 6);
+  
+  text-align: center;
+}
+p{
+  color: rgb(0, 0, 0);
+  text-align: center;
+  
+}
+/* body{
+  
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  
+} */
+img{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+button{
+ margin: auto;
+  display: block;
+}
+
+.Container {
+  display: flex;
+  justify-content: center;
+  align-items: center;   /*  add this */
+  gap: 20px;
+  flex-wrap: wrap;       /*  prevents breaking on small screens */
+}
+
+.card {
+  border: 2px solid #030948;
+  width: 300px;          /* smaller width helps side-by-side */
+  height: auto;          /*  avoid fixed height issues */
+  padding: 10px;         /*  spacing inside */
+  border-radius: 10px;
+  background-image: linear-gradient(
+    to top,
+    rgba(194, 119, 197, 0.8),
+    rgba(198, 132, 110, 0.8),
+    rgba(190, 101, 23, 0.8)
+  );
+}

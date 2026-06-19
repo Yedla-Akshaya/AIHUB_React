@@ -1,0 +1,43 @@
+h4{
+  color:black;
+  text-align: center;
+}
+.App{
+  background-image: linear-gradient(to top,rgb(240, 54, 25),yellow,rgb(222, 120, 25));
+display: flex;
+  flex-direction: column;
+  background-size: cover;
+  min-height: 100vh;
+  
+ 
+}
+.box{
+  border: 2px solid #030948;
+  height: auto;
+  
+ text-align: center;
+ margin-top: 15px;
+ 
+ padding: "10px";
+;
+  
+}
+.Container {
+  background-color: yellow;
+  display: flex;
+  justify-content: center; /* center horizontally */
+  gap: 20px; /* space between boxes */
+
+}
+.box1{
+  margin:10px 10px 10px 10px;
+  background-color: white;
+height:280px;
+width: "300px";
+text-align: center;
+padding:"120px";
+
+}
+img{
+  margin: 10px 10px 10px 10px;
+}
